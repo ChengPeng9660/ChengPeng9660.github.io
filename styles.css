@@ -261,14 +261,14 @@ ol li {
   margin-inline: auto;
   padding: 5px;
   border: 1px solid var(--lighter-gray);
-  border-radius: 12px;
+  border-radius: 24px;
 }
 
 .author__avatar img {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 6px;
+  border-radius: 18px;
 }
 
 .author__content {
