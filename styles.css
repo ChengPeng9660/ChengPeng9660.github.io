@@ -258,17 +258,22 @@ ol li {
   width: 100%;
   min-width: 75px;
   max-width: 175px;
+  aspect-ratio: 1;
   margin-inline: auto;
-  padding: 5px;
-  border: 1px solid var(--lighter-gray);
+  overflow: hidden;
+  border: 6px solid #fff;
   border-radius: 50%;
+  outline: 1px solid var(--lighter-gray);
+  outline-offset: -1px;
 }
 
 .author__avatar img {
   display: block;
   width: 100%;
-  height: auto;
-  border-radius: 50%;
+  height: 100%;
+  object-fit: cover;
+  /* The face sits slightly left of center in the source portrait. */
+  transform: translateX(3.5%) scale(1.08);
 }
 
 .author__content {
@@ -445,8 +450,8 @@ ol li {
     flex: 0 0 75px;
     width: 75px;
     margin-inline: 0;
-    padding: 0;
     border: 0;
+    outline: 0;
   }
 
   .author__content {
